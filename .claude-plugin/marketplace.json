@@ -1,0 +1,14 @@
+{
+  "name": "mehmetcinar",
+  "owner": {
+    "name": "Mehmet Cinar"
+  },
+  "description": "Mehmet Cinar's own skills for Claude Code.",
+  "plugins": [
+    {
+      "name": "mehmetcinar-skills",
+      "source": "./",
+      "description": "One way to carry an idea to main: grill, spec, tickets, start, ship, review, close."
+    }
+  ]
+}

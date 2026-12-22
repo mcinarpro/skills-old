@@ -1,0 +1,16 @@
+{
+  "name": "mehmetcinar-skills",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The circuit's command: where the tickets of a repository stand on their way to main.",
+  "license": "MIT",
+  "bin": {
+    "circuit": "cli/circuit.mjs"
+  },
+  "files": [
+    "cli/circuit.mjs"
+  ],
+  "scripts": {
+    "test": "node --test hooks/guard-push.test.mjs cli/circuit.test.mjs"
+  }
+}
